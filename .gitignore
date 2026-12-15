@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+build/
+out/
+*.crx
+*.zip
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# logs / editor / OS
+*.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# local test artifacts
+test-clips/
+*.mp4
+!docs/**/*.mp4
+
+# opfs / notes scratch (keep repo docs-only until Phase 1)
+scratch/
